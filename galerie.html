@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Galerie | OUR MEMORIES</title>
+    <link rel="stylesheet" href="galerie.css">
+</head>
+<body>
+
+<header class="gallery-header">
+    <a href="index.html" class="logo">OUR MEMORIES ❤️</a>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="histoire.html">Pour toi</a>
+        <a href="galerie.html" class="active">Galerie</a>
+        <a href="lettres.html">Mes lettres</a>
+        <a href="surprises.html">Surprises</a>
+    </nav>
+</header>
+
+<main class="gallery-page">
+
+    <section class="gallery-hero">
+        <span class="gallery-heart">♥</span>
+        <h1>Un univers pour toi, Fernando José</h1>
+        <p>
+            Chaque image est une petite attention.
+            Voici un espace rempli de beauté et de tendresse.
+        </p>
+    </section>
+
+    <section class="gallery-content">
+
+        <div class="gallery-tabs">
+            <button class="gallery-tab active" data-category="fernando">
+                📸 Ses photos
+            </button>
+            <img src="i2.jpeg" alt="photo1">
+            <img src="i5.jpeg" alt="photo2">
+            <img src="i6.jpeg" alt="photo3">
+            <img src="i9.jpeg" alt="photo4">
+
+        <div class="gallery-upload">
+            <h2>Ajouter une image ❤️</h2>
+
+            <form id="photoForm">
+                <input
+                    type="text"
+                    id="photoTitle"
+                    placeholder="Titre de l'image"
+                    required
+                >
+
+                <select id="photoCategory" required>
+                    <option value="fernando">Photo de Fernando</option>
+                    <option value="romantique">Image romantique</option>
+                </select>
+
+                <input
+                    type="file"
+                    id="photoFile"
+                    accept="image/*"
+                    required
+                >
+
+                <button type="submit">Ajouter à la galerie ❤️</button>
+            </form>
+
+            <p class="gallery-notice">
+                Formats image uniquement, taille maximale : 2 Mo.
+            </p>
+        </div>
+
+        <div class="gallery-heading">
+            <h2>Notre petite collection</h2>
+            <p>Des images choisies avec amour.</p>
+        </div>
+
+        <div id="photoGallery" class="photo-gallery"></div>
+
+    </section>
+
+</main>
+
+<footer class="gallery-footer">
+    <p>Créé avec amour par Cécilia ❤️ pour Fernando José</p>
+    <p>© 2026 OUR MEMORIES</p>
+</footer>
+
+
+<script src="galerie.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,145 @@
+.surprises-page {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.surprise-grid {
+    max-width: 1000px;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.surprise-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 22px;
+    box-shadow: 0 5px 25px #bd52781a;
+    transition: 0.3s;
+}
+
+.surprise-card:hover {
+    transform: translateY(-8px);
+}
+
+.surprise-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.surprise-card h2 {
+    color: #bd5278;
+    margin-bottom: 12px;
+}
+
+.surprise-card p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.surprise-card button {
+    border: none;
+    cursor: pointer;
+}
+
+.message-secret {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: #713d50cc;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.message-secret[hidden] {
+    display: none;
+}
+
+.secret-content {
+    background: #fff7f9;
+    max-width: 480px;
+    width: 100%;
+    padding: 40px 25px;
+    border-radius: 25px;
+    position: relative;
+    animation: appear 0.4s ease;
+}
+
+.secret-content h2 {
+    color: #bd5278;
+    margin-bottom: 20px;
+}
+
+.secret-content p {
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.close-secret {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: none;
+    color: #bd5278;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.counter-section {
+    margin: 70px auto;
+    max-width: 800px;
+    padding: 35px 20px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 5px 25px #bd52781a;
+}
+
+.counter-section h2 {
+    color: #bd5278;
+    margin-bottom: 15px;
+}
+
+.counter {
+    margin-top: 25px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #d95e87;
+    line-height: 1.8;
+}
+
+.final-message {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 40px 25px;
+    background: #ffe5ed;
+    border-radius: 25px;
+}
+
+.final-message h2 {
+    color: #bd5278;
+    margin-bottom: 20px;
+}
+
+.final-message p {
+    white-space: pre-line;
+    line-height: 2;
+}
+
+.final-message h3 {
+    color: #bd5278;
+    margin-top: 25px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

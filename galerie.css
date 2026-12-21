@@ -1,0 +1,216 @@
+
+/* GALERIE OUR MEMORIES */
+
+.gallery-header {
+    background: #fff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.gallery-header .logo {
+    color: #bd5278;
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.gallery-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.gallery-header nav a {
+    text-decoration: none;
+    color: #555;
+}
+
+.gallery-header nav a.active {
+    color: #bd5278;
+    font-weight: bold;
+}
+
+.gallery-page {
+    background: #fff7fa;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.gallery-hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(135deg, #f8dce8, #fff0f5);
+}
+
+.gallery-heart {
+    color: #bd5278;
+    font-size: 45px;
+}
+
+.gallery-hero h1 {
+    color: #9d365f;
+    font-size: 32px;
+}
+
+.gallery-hero p {
+    color: #755665;
+    max-width: 550px;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+
+.gallery-content {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.gallery-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.gallery-tab {
+    border: 1px solid #bd5278;
+    background: white;
+    color: #bd5278;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.gallery-tab.active,
+.gallery-tab:hover {
+    background: #bd5278;
+    color: white;
+}
+
+.gallery-upload {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.gallery-upload h2 {
+    text-align: center;
+    color: #a33f68;
+}
+
+.gallery-upload form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.gallery-upload input,
+.gallery-upload select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e8c5d4;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+
+.gallery-upload button {
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    background: #bd5278;
+    color: white;
+    cursor: pointer;
+}
+
+.gallery-notice {
+    color: #888;
+    font-size: 12px;
+    text-align: center;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin: 55px 0 25px;
+    color: #a33f68;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    overflow: hidden;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.photo-card h3 {
+    color: #a33f68;
+}
+
+.photo-card p {
+    color: #777;
+    font-size: 13px;
+}
+
+.delete-photo {
+    background: #bd5278;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.empty-gallery {
+    text-align: center;
+    color: #a33f68;
+    grid-column: 1 / -1;
+    padding: 30px;
+}
+
+.gallery-footer {
+    text-align: center;
+    background: #9d365f;
+    color: white;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .gallery-header {
+        justify-content: center;
+    }
+
+    .gallery-header nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .gallery-hero h1 {
+        font-size: 25px;
+    }
+
+    .gallery-upload {
+        padding: 18px;
+    }
+}

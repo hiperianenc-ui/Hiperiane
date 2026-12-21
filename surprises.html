@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes surprises - OUR MEMORIES ❤️</title>
+    <link rel="stylesheet" href="surprises.css">
+</head>
+<body>
+
+<main class="surprises-page">
+
+    <p class="subtitle">UNE PETITE SURPRISE POUR TOI</p>
+
+    <h1>J'ai quelque chose pour toi, Fernando José ❤️</h1>
+
+    <p class="intro">
+        Chaque enveloppe cache un petit message.
+        Choisis-en une et découvre ce que mon cœur veut te dire.
+    </p>
+
+    <section class="surprise-grid">
+
+        <div class="surprise-card" onclick="openSurprise(0)">
+            <div class="surprise-icon">💌</div>
+            <h2>Un petit mot</h2>
+            <p>Une pensée pour toi.</p>
+            <button class="btn">Ouvrir</button>
+        </div>
+
+        <div class="surprise-card" onclick="openSurprise(1)">
+            <div class="surprise-icon">❤️</div>
+            <h2>Pourquoi toi ?</h2>
+            <p>Découvre ce qui te rend spécial.</p>
+            <button class="btn">Ouvrir</button>
+        </div>
+
+        <div class="surprise-card" onclick="openSurprise(2)">
+            <div class="surprise-icon">🎁</div>
+            <h2>Un vœu pour nous</h2>
+            <p>Un souhait pour notre avenir.</p>
+            <button class="btn">Ouvrir</button>
+        </div>
+
+    </section>
+
+    <section class="message-secret" id="messageSecret" hidden>
+        <div class="secret-content">
+            <button class="close-secret" onclick="closeSurprise()">×</button>
+            <div class="surprise-icon">💖</div>
+            <h2 id="secretTitle"></h2>
+            <p id="secretText"></p>
+        </div>
+    </section>
+
+    <section class="counter-section">
+        <h2>Le temps de notre histoire ⏳</h2>
+        <p>Chaque seconde est un nouveau souvenir.</p>
+
+        <div id="loveCounter" class="counter">
+            En attente de notre date de rencontre ❤️
+        </div>
+    </section>
+
+    <section class="final-message">
+        <div class="surprise-icon">💝</div>
+        <h2>Fernando José, un dernier mot...</h2>
+        <p>
+            Si je pouvais choisir encore et encore,
+            je choisirais de construire de beaux souvenirs
+            avec toi.
+
+            Merci de faire partie de mon histoire.
+            Notre livre n'est pas terminé, il ne fait que commencer.
+        </p>
+
+        <h3>Avec tout mon amour ❤️</h3>
+    </section>
+
+    <a href="index.html" class="btn">Retour à notre accueil ♥</a>
+
+</main>
+
+<footer>
+    Pour toujours, nos souvenirs. ❤️
+</footer>
+
+<script src="surprises.js"></script>
+</body>
+</html>

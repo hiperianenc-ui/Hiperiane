@@ -1,0 +1,107 @@
+.story {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 20px auto 55px;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.timeline {
+    max-width: 750px;
+    margin: auto;
+    position: relative;
+    padding: 10px 0 40px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 40px;
+    width: 3px;
+    background: #e8a2b9;
+    transform: translateX(-50%);
+}
+
+.moment {
+    position: relative;
+    width: 50%;
+    padding: 20px;
+}
+
+.moment:nth-child(odd) {
+    left: 0;
+    text-align: right;
+}
+
+.moment:nth-child(even) {
+    left: 50%;
+    text-align: left;
+}
+
+.heart {
+    position: absolute;
+    right: -17px;
+    top: 25px;
+    width: 34px;
+    height: 34px;
+    background: #d95e87;
+    color: white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    z-index: 2;
+}
+
+.moment:nth-child(even) .heart {
+    left: -17px;
+}
+
+.moment-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px #bd52781a;
+}
+
+.moment-card span {
+    color: #d95e87;
+    font-size: 12px;
+}
+
+.moment-card h2 {
+    margin: 12px 0;
+    color: #bd5278;
+    font-size: 21px;
+}
+
+.moment-card p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+@media(max-width: 600px) {
+    .timeline::before {
+        left: 12px;
+    }
+
+    .moment,
+    .moment:nth-child(even),
+    .moment:nth-child(odd) {
+        width: 100%;
+        left: 0;
+        padding-left: 40px;
+        text-align: left;
+    }
+
+    .heart,
+    .moment:nth-child(even) .heart {
+        left: -4px;
+        right: auto;
+    }
+}
